@@ -1,16 +1,15 @@
 
+# FreshMart Business Performance Dashboard 
 
-<img width="978" height="529" alt="Screenshot 2026-10-29 140022" src="https://github.com/user-attachments/assets/70280a7a-4997-4d18-9584-74b39249f5a2" />
+<img width="982" height="529" alt="Freshmart Dashboard img" src="https://github.com/user-attachments/assets/e584aefc-289c-4063-b644-babe2ff89c4a" />
 
-# FreshMart Business Performance Dashboard 📊
-
-## 📌 Project Overview
+## Project Overview
 
 The **FreshMart Business Performance Dashboard** is an interactive Microsoft Excel dashboard project designed to analyze the business performance of a multi-location retail company.
 
 The project focuses on understanding sales, profitability, customer behavior, product performance, store performance, and sales channels. It helps management identify business trends, compare performance, and make data-driven decisions.
 
-## 🎯 Business Problem
+## Business Problem
 
 FreshMart manages multiple stores, products, customers, and sales channels. However, analyzing these datasets separately makes it difficult to understand overall business performance.
 
@@ -18,7 +17,7 @@ High sales do not always mean high profit because discounts, costs, and returns 
 
 This project brings key business metrics together in an interactive dashboard to help identify strong-performing areas and those requiring further investigation.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze overall sales, costs, and profitability.
 - Compare performance across stores and regions.
@@ -27,7 +26,7 @@ This project brings key business metrics together in an interactive dashboard to
 - Analyze discounts, returns, and sales channels.
 - Present business insights through an interactive Excel dashboard.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - **Microsoft Excel**
 - Data Cleaning and Preparation
@@ -36,7 +35,7 @@ This project brings key business metrics together in an interactive dashboard to
 - Interactive Slicers and Filters
 - Data Visualization and Business Analysis
 
-## 📂 Dataset Overview
+## Dataset Overview
 
 The project uses six related datasets provided for the FreshMart analysis.
 
@@ -51,7 +50,7 @@ The project uses six related datasets provided for the FreshMart analysis.
 
 *Record counts are based on the supplied Business Requirements Document.*
 
-## 📈 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The dashboard is designed to track the following metrics:
 
@@ -65,7 +64,7 @@ The dashboard is designed to track the following metrics:
 - **Total Discount:** Discounts applied to transactions.
 - **Return Rate:** Proportion of transactions or sales affected by returns, depending on the selected definition.
 
-## 📊 Dashboard Analysis
+##  Dashboard Analysis
 
 The project covers the following business analysis areas:
 
@@ -87,7 +86,7 @@ Compare sales and profit across channels, payment modes, and other available tra
 ### 6. Discount and Return Analysis
 Examine discount patterns and return-status trends to understand their relationship with profitability.
 
-## 🔄 Project Workflow
+##  Project Workflow
 
 1. Understand the business requirements.
 2. Inspect the supplied datasets and their relationships.
@@ -99,7 +98,7 @@ Examine discount patterns and return-status trends to understand their relations
 8. Validate calculations and summarize business insights.
 9. Develop recommendations based on the analysis.
 
-## 💡 Business Value
+##  Business Value
 
 This dashboard provides a consolidated view of FreshMart's business performance and helps stakeholders:
 
@@ -109,7 +108,7 @@ This dashboard provides a consolidated view of FreshMart's business performance 
 - Evaluate discount, return, and channel patterns.
 - Make informed decisions using data-driven insights.
 
-## ⚠️ Data Considerations
+## Data Considerations
 
 - KPI calculations should be validated against the source data.
 - Missing values should be handled according to their business meaning rather than automatically replaced with zero.
@@ -117,7 +116,7 @@ This dashboard provides a consolidated view of FreshMart's business performance 
 - Store targets require appropriate alignment with the transaction reporting period.
 - Observed patterns do not necessarily establish causation.
 
-## 📁 Project Deliverables
+## Project Deliverables
 
 - Prepared Excel data
 - Supporting calculations and analysis
@@ -126,7 +125,7 @@ This dashboard provides a consolidated view of FreshMart's business performance 
 - Business insights and recommendations
 - Project documentation
 
-## 👩‍💻 Project Information
+## Project Information
 
 **Project Name:** FreshMart Business Performance Dashboard  
 **Domain:** Retail Analytics  
